@@ -16,7 +16,7 @@ social: true
 
 I am a data scientist working on forecasting, statistical modeling, and experiments. I use Python and SQL to build forecasting systems and apply machine learning and Bayesian methods.
 
-Previously, I was a research associate at Johannes Gutenberg University Mainz, where I completed my doctorate in behavioral economics. My research used experiments, statistical modeling, and machine learning to study decision-making. I also spent time with the Machine Learning and Economics Group at the University of Oxford.
+Previously, I was a research associate at Johannes Gutenberg University Mainz, where I completed my doctorate in behavioral economics. My research used experiments, statistical modeling, and machine learning to study decision-making.
 
 ## Selected research
 
