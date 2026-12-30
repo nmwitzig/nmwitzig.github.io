@@ -1,5 +1,20 @@
 # al-folio
 
+## Local development
+
+The site requires Ruby 3.2, Bundler, ImageMagick, and Jupyter's `nbconvert`.
+On this Mac, these tools are installed separately from the system tools. To
+build and preview the site, run:
+
+```sh
+export PATH="$HOME/.local/share/nmwitzig-jekyll/ruby/bin:$HOME/.local/share/nmwitzig-jekyll/jupyter/bin:$HOME/.local/share/nmwitzig-jekyll/ImageMagick-7.1.2-39-portable-Q16-macos-arm64/bin:$PATH"
+bundle install
+bundle exec jekyll serve
+```
+
+Then open `http://127.0.0.1:4000`. The dependency lockfile also includes the
+Linux platform used by the deployment workflow.
+
 <div align="center">
 
 [![Preview](assets/img/readme_preview/al-folio-preview.png)](https://alshedivat.github.io/al-folio/)
