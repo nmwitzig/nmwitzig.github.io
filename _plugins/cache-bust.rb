@@ -43,7 +43,10 @@ module Jekyll
         end
 
         def bust_css_cache(file_name)
-            CacheDigester.new(file_name: file_name, directory: 'assets/_sass').digest!
+            sources = Dir.glob('_sass/**/*').select { |path| File.file?(path) }
+            sources.concat(['assets/css/main.scss', '_config.yml'])
+            digest = Digest::MD5.hexdigest(sources.sort.map { |path| File.binread(path) }.join)
+            [file_name, '?', digest].join
         end
     end
 end

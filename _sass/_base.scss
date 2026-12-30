@@ -378,15 +378,19 @@ blockquote {
   .contact-icons {
     font-size: 4rem;
 
-    .social-link-label {
+    .bluesky-link {
       color: var(--global-text-color);
-      font-size: 1.1rem;
-      font-weight: 500;
-      vertical-align: middle;
 
       &:hover {
         color: var(--global-theme-color);
       }
+    }
+
+    .bluesky-icon {
+      width: 0.85em;
+      height: 0.85em;
+      vertical-align: -0.08em;
+      fill: currentColor;
     }
 
     a {
